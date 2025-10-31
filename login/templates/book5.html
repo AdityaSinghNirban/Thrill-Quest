@@ -1,0 +1,111 @@
+html
+Copy code
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='book.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='img.css') }}"> <!-- Include the CSS for the image grid -->
+    <title>Booking Website</title>
+</head>
+<body>
+    <div class="container">
+        <!-- Include the HTML structure for the responsive image grid here -->
+        <!-- Header -->
+
+        <!-- Photo Grid -->
+        <div class="row">
+            <!-- Include your images here -->
+            <div class="column">
+                <div class="img-hover-zoom">
+                    <img src="{{ url_for('static', filename='img46.jpg') }}" style="width:100%" alt="">
+                </div>
+                <div class="img-hover-zoom">
+                    <img src="{{ url_for('static', filename='img47.jpg') }}" style="width:100%" alt="">
+                </div>
+    
+            </div>
+            <!-- Include other columns with images here -->
+            <div class="column">
+                <div class="img-hover-zoom">
+                    <img src="{{ url_for('static', filename='img48.jpg') }}" style="width:100%" alt="">
+                </div>
+                <div class="img-hover-zoom">
+                    <img src="{{ url_for('static', filename='img49.jpg') }}" style="width:100%" alt="">
+                </div>
+        
+    
+            </div>
+    
+            <div class="column">
+                <div class="img-hover-zoom">
+                    <img src="{{ url_for('static', filename='img50.jpg') }}" style="width:100%" alt="">
+                </div>
+                <div class="img-hover-zoom">
+                    <img src="{{ url_for('static', filename='img51.jpg') }}" style="width:100%" alt="">
+                </div>
+              
+            </div>
+    
+            
+        </div>
+    </div>
+
+    <header>
+        <h1>BOOKING PAGE</h1>
+    </header>
+
+
+    <main>
+        <section id="trekking-info">
+            <p>
+                
+                Jungle safari is an adventure activity that involves exploring natural habitats, typically dense forests or jungles, to observe wildlife in their natural environment.
+                Are you ready to immerse yourself in the heart of the wilderness and encounter exotic wildlife up close? From majestic big cats like lions and tigers to playful primates like monkeys and lemurs, our jungle safaris offer unforgettable encounters.
+                Book your jungle safari adventure today and immerse yourself in the beauty, excitement, and wonder of the natural world.
+            </p>
+        </section>
+        <section id="booking-form">
+            <h2>Book here</h2>
+            <form action="{{ url_for('book') }}" method="post">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="date">Date:</label>
+                <input type="date" id="date" name="date" required>
+
+                <label for="payment">Slots Available:</label>
+                <select id="slots" name="slots" required>
+                    <option value="10am">10:00 AM</option>
+                    <option value="11am">11:00 AM</option>
+                    <option value="12pm">12:00 PM</option>
+                    <!-- Add more options as needed -->
+                </select>
+                
+                <label for="person">Number of person:</label>
+                    <input type="number" required>
+    
+                <label for="payment_method">Payment Method:</label>
+                <select id="payment_method" name="payment_method" required>
+                    <option value="credit_card">Credit Card</option>
+                    <option value="debit_card">Debit Card</option>
+                    <option value="paypal">PayPal</option>
+                    <!-- Add more options as needed -->
+                </select>
+                
+                </br>
+
+                <button type="submit">Book Now</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Booking Website. All rights reserved.</p>
+    </footer>
+</body>
+</html>

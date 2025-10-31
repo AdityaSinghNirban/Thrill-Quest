@@ -1,0 +1,112 @@
+html
+Copy code
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='book.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='img.css') }}"> <!-- Include the CSS for the image grid -->
+    <title>Booking Website</title>
+</head>
+<body>
+    <div class="container">
+        <!-- Include the HTML structure for the responsive image grid here -->
+        <!-- Header -->
+
+        <!-- Photo Grid -->
+        <div class="row">
+            <!-- Include your images here -->
+            <div class="column">
+                <div class="img-hover-zoom">
+                    <img src="{{ url_for('static', filename='img61.jpg') }}" style="width:100%" alt="">
+                </div>
+                <div class="img-hover-zoom">
+                    <img src="{{ url_for('static', filename='img62.jpg') }}" style="width:100%" alt="">
+                </div>
+              
+            </div>
+            <!-- Include other columns with images here -->
+            <div class="column">
+                <div class="img-hover-zoom">
+                    <img src="{{ url_for('static', filename='img63.jpg') }}" style="width:100%" alt="">
+                </div>
+                <div class="img-hover-zoom">
+                    <img src="{{ url_for('static', filename='img64.jpg') }}" style="width:100%" alt="">
+                </div>
+              
+    
+            </div>
+    
+            <div class="column">
+                <div class="img-hover-zoom">
+                    <img src="{{ url_for('static', filename='img65.jpg') }}" style="width:100%" alt="">
+                </div>
+                <div class="img-hover-zoom">
+                    <img src="{{ url_for('static', filename='img66.jpg') }}" style="width:100%" alt="">
+                </div>
+             
+            </div>
+    
+            
+        </div>
+    </div>
+
+    <header>
+        <h1>BOOKING PAGE</h1>
+    </header>
+
+
+    <main>
+        <section id="trekking-info">
+            <p>
+                Look no further than rope course adventure sports! Offering a thrilling blend of physical challenge.
+                rope course, typically consists of a series of elevated obstacles, challenges, and elements constructed with ropes, cables, and wood. Participants navigate through 
+                the course while wearing safety harnesses and helmets, balancing on ropes, crossing wobbly bridges, and traversing zip lines.
+                guides will provide thorough safety instructions ensuring that you can enjoy the course with peace of mind.
+                
+            </p>
+        </section>
+        <section id="booking-form">
+            <h2>Book here</h2>
+            <form action="{{ url_for('book') }}" method="post">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="date">Date:</label>
+                <input type="date" id="date" name="date" required>
+
+                <label for="payment">Slots Available:</label>
+                <select id="slots" name="slots" required>
+                    <option value="10am">10:00 AM</option>
+                    <option value="11am">11:00 AM</option>
+                    <option value="12pm">12:00 PM</option>
+                    <!-- Add more options as needed -->
+                </select>
+                
+                <label for="person">Number of person:</label>
+                    <input type="number" required>
+    
+                <label for="payment_method">Payment Method:</label>
+                <select id="payment_method" name="payment_method" required>
+                    <option value="credit_card">Credit Card</option>
+                    <option value="debit_card">Debit Card</option>
+                    <option value="paypal">PayPal</option>
+                    <!-- Add more options as needed -->
+                </select>
+                
+                </br>
+
+                <button type="submit">Book Now</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Booking Website. All rights reserved.</p>
+    </footer>
+</body>
+</html>

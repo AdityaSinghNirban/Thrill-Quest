@@ -1,0 +1,118 @@
+html
+Copy code
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='book.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='img.css') }}"> <!-- Include the CSS for the image grid -->
+    <title>Booking Website</title>
+</head>
+<body>
+    <div class="container">
+        <!-- Include the HTML structure for the responsive image grid here -->
+        <!-- Header -->
+
+        <!-- Photo Grid -->
+        <div class="row">
+            <!-- Include your images here -->
+            <div class="column">
+                <div class="img-hover-zoom">
+                    <img src="{{ url_for('static', filename='img20.jpg') }}" style="width:100%" alt="">
+                </div>
+                <div class="img-hover-zoom">
+                    <img src="{{ url_for('static', filename='img21.jpg') }}" style="width:100%" alt="">
+                </div>
+                <div class="img-hover-zoom">
+                    <img src="{{ url_for('static', filename='img22.jpg') }}" style="width:100%" alt="">
+                </div>
+            </div>
+            <!-- Include other columns with images here -->
+            <div class="column">
+                <div class="img-hover-zoom">
+                    <img src="{{ url_for('static', filename='img24.jpg') }}" style="width:100%" alt="">
+                </div>
+                <div class="img-hover-zoom">
+                    <img src="{{ url_for('static', filename='img25.jpg') }}" style="width:100%" alt="">
+                </div>
+                <div class="img-hover-zoom">
+                    <img src="{{ url_for('static', filename='img26.jpg') }}" style="width:100%" alt="">
+                </div>
+    
+            </div>
+    
+            <div class="column">
+                <div class="img-hover-zoom">
+                    <img src="{{ url_for('static', filename='img27.jpg') }}" style="width:100%" alt="">
+                </div>
+                <div class="img-hover-zoom">
+                    <img src="{{ url_for('static', filename='img30.jpg') }}" style="width:100%" alt="">
+                </div>
+                <div class="img-hover-zoom">
+                    <img src="{{ url_for('static', filename='img29.jpg') }}" style="width:100%" alt="">
+                </div>
+    
+            </div>
+    
+            
+        </div>
+    </div>
+
+    <header>
+        <h1>BOOKING PAGE</h1>
+    </header>
+
+
+    <main>
+        <section id="trekking-info">
+            <p>
+                The sound of the wind rushing past and the vast expanse of sky above, paragliding offers a sense of freedom unlike any other.
+                Involves flying through the air using a specially designed parachute-like wing called a paraglider.With careful training and
+                equipment, paragliding offers a unique blend of  excitement, and natural beauty. 
+                Book your flight today and experience the freedom of flight like never before!"
+            </p>
+        </section>
+        <section id="booking-form">
+            <h2>Book here</h2>
+            <form action="{{ url_for('book') }}" method="post">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="date">Date:</label>
+                <input type="date" id="date" name="date" required>
+
+                <label for="payment">Slots Available:</label>
+                <select id="slots" name="slots" required>
+                    <option value="10am">10:00 AM</option>
+                    <option value="11am">11:00 AM</option>
+                    <option value="12pm">12:00 PM</option>
+                    <!-- Add more options as needed -->
+                </select>
+                
+                <label for="person">Number of person:</label>
+                    <input type="number" required>
+    
+                <label for="payment_method">Payment Method:</label>
+                <select id="payment_method" name="payment_method" required>
+                    <option value="credit_card">Credit Card</option>
+                    <option value="debit_card">Debit Card</option>
+                    <option value="paypal">PayPal</option>
+                    <!-- Add more options as needed -->
+                </select>
+                
+                </br>
+
+                <button type="submit">Book Now</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Booking Website. All rights reserved.</p>
+    </footer>
+</body>
+</html>

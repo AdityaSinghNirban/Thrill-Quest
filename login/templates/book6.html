@@ -1,0 +1,120 @@
+html
+Copy code
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='book.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='img.css') }}"> <!-- Include the CSS for the image grid -->
+    <title>Booking Website</title>
+</head>
+<body>
+    <div class="container">
+        <!-- Include the HTML structure for the responsive image grid here -->
+        <!-- Header -->
+
+        <!-- Photo Grid -->
+        <div class="row">
+            <!-- Include your images here -->
+            <div class="column">
+                <div class="img-hover-zoom">
+                    <img src="{{ url_for('static', filename='img52.jpg') }}" style="width:100%" alt="">
+                </div>
+                <div class="img-hover-zoom">
+                    <img src="{{ url_for('static', filename='img53.jpg') }}" style="width:100%" alt="">
+                </div>
+                <div class="img-hover-zoom">
+                    <img src="{{ url_for('static', filename='img54.jpg') }}" style="width:100%" alt="">
+                </div>
+            </div>
+            <!-- Include other columns with images here -->
+            <div class="column">
+                <div class="img-hover-zoom">
+                    <img src="{{ url_for('static', filename='img55.jpg') }}" style="width:100%" alt="">
+                </div>
+                <div class="img-hover-zoom">
+                    <img src="{{ url_for('static', filename='img56.jpg') }}" style="width:100%" alt="">
+                </div>
+                <div class="img-hover-zoom">
+                    <img src="{{ url_for('static', filename='img57.jpg') }}" style="width:100%" alt="">
+                </div>
+    
+            </div>
+    
+            <div class="column">
+                <div class="img-hover-zoom">
+                    <img src="{{ url_for('static', filename='img58.jpg') }}" style="width:100%" alt="">
+                </div>
+                <div class="img-hover-zoom">
+                    <img src="{{ url_for('static', filename='img59.jpg') }}" style="width:100%" alt="">
+                </div>
+                <div class="img-hover-zoom">
+                    <img src="{{ url_for('static', filename='img60.jpg') }}" style="width:100%" alt="">
+                </div>
+    
+            </div>
+    
+            
+        </div>
+    </div>
+
+    <header>
+        <h1>BOOKING PAGE</h1>
+    </header>
+
+
+    <main>
+        <section id="trekking-info">
+            <p>
+                Experience the timeless allure of the desert with our captivating desert safari adventures!
+                Witness nature's masterpiece as the sun sets over the horizon, painting the sky in a breathtaking
+                 display of colors.Each desert safari promises a blend of adventure, exploration, and relaxation With comfortable and 
+                  guidance every step of the way, our camel riding and desert safari are designed to provide you with memories that will last a lifetime.
+                Book your desert expedition today and let the spirit of the desert captivate your soul!
+                Embark on an unforgettable journey through the mesmerizing desert landscapes with our exclusive dessert safari experiences. Feel the rush as you traverse towering sand dunes in 4x4 vehicles, dune buggies, or even on camelback
+            </p>
+        </section>
+        <section id="booking-form">
+            <h2>Book here</h2>
+            <form action="{{ url_for('book') }}" method="post">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="date">Date:</label>
+                <input type="date" id="date" name="date" required>
+
+                <label for="payment">Slots Available:</label>
+                <select id="slots" name="slots" required>
+                    <option value="10am">10:00 AM</option>
+                    <option value="11am">11:00 AM</option>
+                    <option value="12pm">12:00 PM</option>
+                    <!-- Add more options as needed -->
+                </select>
+                
+                <label for="person">Number of person:</label>
+                    <input type="number" required>
+    
+                <label for="payment_method">Payment Method:</label>
+                <select id="payment_method" name="payment_method" required>
+                    <option value="credit_card">Credit Card</option>
+                    <option value="debit_card">Debit Card</option>
+                    <option value="paypal">PayPal</option>
+                    <!-- Add more options as needed -->
+                </select>
+                
+                </br>
+
+                <button type="submit">Book Now</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Booking Website. All rights reserved.</p>
+    </footer>
+</body>
+</html>

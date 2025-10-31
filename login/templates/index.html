@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <title>Website Home Page</title>
+    <!-- Font Awesome -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="{{ url_for('static', filename='slider-style.css') }}">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css?family=Nunito:300,600,900|Raleway:300,400,500&display=swap" rel="stylesheet">  
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <!-- Main Stylesheet File -->
+    <link href="{{ url_for('static', filename='style2.css') }}" rel="stylesheet">
+    
+</head>
+<body>
+    <div class="bgimage">
+        <div class="menu">
+            <img src="{{ url_for('static', filename='logo.png') }}" class="logo">
+            <div class="rightmenu">
+                <ul>
+                    <li id="firstlist"><a href="#home"></a>Home</li>
+                    <li class ="about-us"><a href="#pricing-table">Services</a></li>
+                    <li class="about-us"><a href="#about">About Us</a></li>
+                    <li class="about-us"><a href="#contact">Customer Support</a></li>
+                    <li class="about-us"><a href="#contact">Reviews</a></li>
+                </ul>
+            </div>
+        </div>
+        <section id="home">
+        <div class="text">
+            <h4>Dare to Explore</h4>
+            <h1>Thrill Quest </h1>
+            <h3> "Live Life on the Edge: Push Boundaries, Embrace Adventure!" </h3>
+            <button class="btn"><a href="{{ url_for('login') }}">Login</a></button>
+            <button class="btn"><a href="{{ url_for('signup') }}">Register</a></button>
+        </div>
+    </div>
+</section>
+    <div id="pricing-table" class="pricing-table-title">
+        <h2>Pricing Table</h2>
+    </div>
+    <div class="pricing-table table">
+
+        <div class="ptable-item">
+            <div class="ptable-single">
+                <div class="ptable-header">
+                    <div class="ptable-icon">
+                        <i class="fa fa-home"></i>
+                    </div>
+                    <div class="ptable-title">
+                        <h2>Trekking</h2>
+                    </div>
+                    <div class="ptable-price">
+                        <h2><small>Rs</small>299 <span>/P</span></h2>
+                    </div>
+                </div>
+                <div class="ptable-body">
+                    <div class="ptable-description">
+                        <ul>
+                            <li>Trekking is a form </li>
+                            <li>of outdoor adventure activity that</li> 
+                            <li>involves traveling on foot through natural</li>                          
+                            <li>landscapes, typically over long distances </li> 
+                            <li>to explore and experience nature up close.</li>
+                            <li>to explore and experience nature up close.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="ptable-footer">
+                </div>
+            </div>
+        </div>
+
+        <div class="ptable-item">
+            <!-- Content for the 2nd pricing table item (GoKart) is here -->
+            <div class="ptable-single">
+                <div class="ptable-header">
+                    <div class="ptable-icon">
+                        <i class="fa fa-home"></i>
+                    </div>
+                    <div class="ptable-title">
+                        <h2>GoKart</h2>
+                    </div>
+                    <div class="ptable-price">
+                        <h2><small>Rs</small>399 <span>/P</span></h2>
+                    </div>
+                </div>
+                <div class="ptable-body">
+                    <div class="ptable-description">
+                        <ul>
+                            <li>                        </li>
+                            <li>                        </li>
+                            <li>                        </li>
+                            <li>                        </li>
+                            <li>Go karting is like racing </li>
+                            <li>in miniature cars around a track,</li>
+                            <li>perfect for adrenaline junkies and </li>
+                            <li>those who love speed.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="ptable-footer">
+                </div>
+            </div>
+        </div>
+
+        <div class="ptable-item">
+            <!-- Content for the 3rd pricing table item (Zipline) is here -->
+            <div class="ptable-single">
+                <div class="ptable-header">
+                    <div class="ptable-icon">
+                        <i class="fa fa-home"></i>
+                    </div>
+                    <div class="ptable-title">
+                        <h2>Zipline</h2>
+                    </div>
+                    <div class="ptable-price">
+                        <h2><small>Rs</small>499 <span>/P</span></h2>
+                    </div>
+                </div>
+                <div class="ptable-body">
+                    <div class="ptable-description">
+                        <ul>
+                            <li>                        </li>
+                            <li>                        </li>
+                            <li>Ziplining is an adventure sport </li>
+                            <li>where participants glide along a </li>
+                            <li> suspended cable or wire, typically </li>
+                            <li> wearing a harness and connected to </li>
+                            <li>a pulley system.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="ptable-footer">
+                </div>
+            </div>
+        </div>
+
+        <div class="ptable-item">
+            <!-- Content for the 4th pricing table item (Desert Safari) is here -->
+            <div class="ptable-single">
+                <div class="ptable-header">
+                    <div class="ptable-icon">
+                        <i class="fa fa-home"></i>
+                    </div>
+                    <div class="ptable-title">
+                        <h2>Desert Safari</h2>
+                    </div>
+                    <div class="ptable-price">
+                        <h2><small>Rs</small>599 <span>/P</span></h2>
+                    </div>
+                </div>
+                <div class="ptable-body">
+                    <div class="ptable-description">
+                        <ul>
+                            <li>                        </li>
+                            <li>                        </li>
+                            <li>                        </li>
+                            <li>A dessert safari sounds like a thrilling </li>
+                            <li> adventure! Exploring the vast </li>
+                            <li> expanses of sand dunes,</li>
+                            <li> enjoying traditional entertainment</li>
+                            <li>                        </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="ptable-footer">
+                </div>
+            </div>
+        </div>
+
+        <div class="ptable-item">
+            <!-- Content for the 5th pricing table item (Rope Course) is here -->
+            <div class="ptable-single">
+                <div class="ptable-header">
+                    <div class="ptable-icon">
+                        <i class="fa fa-home"></i>
+                    </div>
+                    <div class="ptable-title">
+                        <h2>Rope Course</h2>
+                    </div>
+                    <div class="ptable-price">
+                        <h2><small>Rs</small>699 <span>/P</span></h2>
+                    </div>
+                </div>
+                <div class="ptable-body">
+                    <div class="ptable-description">
+                        <ul>
+                            <li>                        </li>
+                            <li>                        </li>
+                            <li>Rope courses are exhilarating</li>
+                            <li> adventure sports that involve </li>
+                            <li> traversing obstacles like zip lines,</li> 
+                            <li> bridges, and tightropes suspended </li>
+                            <li> high above the ground.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="ptable-footer">
+                </div>
+            </div>
+        </div>
+
+        <div class="ptable-item">
+            <!-- Content for the 6th pricing table item (Jungle Safari) is here -->
+            <div class="ptable-single">
+                <div class="ptable-header">
+                    <div class="ptable-icon">
+                        <i class="fa fa-home"></i>
+                    </div>
+                    <div class="ptable-title">
+                        <h2>Jungle Safari</h2>
+                    </div>
+                    <div class="ptable-price">
+                        <h2><small>Rs</small>799 <span>/P</span></h2>
+                    </div>
+                </div>
+                <div class="ptable-body">
+                    <div class="ptable-description">
+                        <ul>
+                            <li>                        </li>
+                            <li>                        </li>
+                            <li>Jungle safari is an adventure activity</li>
+                             <li>that involves exploring natural habitats, </li>
+                             <li>typically dense forests or jungles, to observe</li>
+                             <li>wildlife in their natural environment.</li>
+                             <li>                        </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="ptable-footer">
+                </div>
+            </div>
+        </div>
+
+
+
+        <div class="ptable-item">
+            <!-- Content for the 7th pricing table item (Rope Course) is here -->
+            <div class="ptable-single">
+                <div class="ptable-header">
+                    <div class="ptable-icon">
+                        <i class="fa fa-home"></i>
+                    </div>
+                    <div class="ptable-title">
+                        <h2>Paragliding</h2>
+                    </div>
+                    <div class="ptable-price">
+                        <h2><small>Rs</small>899 <span>/P</span></h2>
+                    </div>
+                </div>
+                <div class="ptable-body">
+                    <div class="ptable-description">
+                        <ul>
+                            <li>                        </li>
+                            <li>                        </li>
+                            <li>                        </li>
+                            <li>Paragliding is an exhilarating</li>
+                            <li>sport where participants glide </li>
+                            <li>through the air using a parachute-like wing.</li>
+                            <li>                        </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="ptable-footer">
+                </div>
+            </div>
+        </div>
+    </div>
+    <section id="welcome">
+        <h3>Note: For booking sports activities login first.</h3>
+    </section>
+
+    
+
+    <!-- BG Slider -->
+    <section id="about">
+
+    <h2>ABOUT US</h2>    
+    <div class="slideshow-container">
+
+        <div class="mySlides fade">
+            <img src="{{ url_for('static', filename='img8.jpg') }}" style="width:100%">
+            <div class="text">Get ready to unleash your inner adventurer with Thrill Quest – where every journey begins with a thrill!
+                Your gateway to the world of adrenaline-fueled adventures! At Thrill Quest, we're on a mission to make every thrill-seeker's
+                 dream a reality by offering a seamless platform to discover, book, and experience the most exhilarating activities imaginable.
+                 From heart-pounding activities like skydiving, bungee jumping, and whitewater rafting to more serene pursuits like hiking, kayaking, 
+                 and wildlife safaris, ThrillQuest offers something for everyone.</div>
+            
+        </div>
+
+        <div class="mySlides fade">
+            <img src="{{ url_for('static', filename='img9.jpg') }}" style="width:100%">
+            <div class="text">Get ready to unleash your inner adventurer with Thrill Quest – where every journey begins with a thrill!
+                Your gateway to the world of adrenaline-fueled adventures! At Thrill Quest, we're on a mission to make every thrill-seeker's
+                 dream a reality by offering a seamless platform to discover, book, and experience the most exhilarating activities imaginable.
+                 From heart-pounding activities like skydiving, bungee jumping, and whitewater rafting to more serene pursuits like hiking, kayaking, 
+                 and wildlife safaris, ThrillQuest offers something for everyone.</div>
+            
+        </div>
+
+        <div class="mySlides fade">
+            <img src="{{ url_for('static', filename='img26.jpg') }}" style="width:100%">
+            <div class="text">Get ready to unleash your inner adventurer with Thrill Quest – where every journey begins with a thrill!
+                Your gateway to the world of adrenaline-fueled adventures! At Thrill Quest, we're on a mission to make every thrill-seeker's
+                 dream a reality by offering a seamless platform to discover, book, and experience the most exhilarating activities imaginable.
+                 From heart-pounding activities like skydiving, bungee jumping, and whitewater rafting to more serene pursuits like hiking, kayaking, 
+                 and wildlife safaris, ThrillQuest offers something for everyone.</div>
+        </div>
+
+        
+
+    </div>
+    
+    </section>
+    <br>
+
+    <div style="text-align:center">
+        <span class="dot" onclick="currentSlide(1)"></span>
+        <span class="dot" onclick="currentSlide(2)"></span>
+        <span class="dot" onclick="currentSlide(3)"></span>
+    </div>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+    <section id="contact">
+        <div class="contact">
+            <img src="{{ url_for('static', filename='logo.png') }}" class="logo1">
+            <h1>CONTACT<span class="span2"> US </span></h1>
+            <div class="contactinfo">
+                <div class="box3">
+                    <img src="{{ url_for('static', filename='location.png') }}" class="icon">
+                        <h3>Address</h3><br>
+                        <p>Shastri Nagar</p>
+                </div>
+                <div class="box3">
+                    <img src="{{ url_for('static', filename='phone.png') }}" class="icon">
+                        <h3>Phone</h3><br>
+                        <p>1800-180-0001</p>
+                </div>
+                <div class="box3">
+                    <img src="{{ url_for('static', filename='gmail.png') }}" class="icon">
+                        <h3>Email</h3><br>
+                        <p>thrillquest@gmail.com</p>
+                </div>
+            </div>
+            <div class="form">
+                <h2>Review Section</h2>
+                <div class="formbox">
+                    <div class="inputbox w50">
+                        <input type="text1" required>
+                        <span> First Name </span>
+                    </div>
+                    <div class="inputbox w50">
+                        <input type="text1" required>
+                        <span> Last Name </span>
+                    </div>
+                    <div class="inputbox w50">
+                        <input type="text1" required>
+                        <span> Email </span>
+                    </div>
+                    <div class="inputbox w50">
+                        <input type="number" required>
+                        <span> Number </span>
+                    </div>
+                    <div class="inputbox w100">
+                        <textarea required></textarea>
+                        <span>Your Review...</span>
+                    </div>
+                    <div class="inputbox w100">
+                        <button type="submit" class="btn">Submit</button>
+                    </div> 
+                </div>
+        </div>
+    </section>
+</body>
+</html>
